@@ -6,9 +6,18 @@
 
 <img width="1854" height="705" alt="Index" src="https://github.com/user-attachments/assets/645f08d5-60b2-4b7b-9f17-9e82791db264" />
 
-**Projeto pessoal** criado para testar minhas habilidades e explorar o que a plataforma **ServiceNow** permite construir: um portal de autoatendimento completo, com identidade visual própria, pensado para facilitar a abertura de solicitações, o pedido de suporte e a busca por conhecimento.
+O **Aura Plus** é um projeto pessoal dentro do **ServiceNow** com identidade visual própria, desenvolvido para testar e aplicar meus conhecimentos na plataforma.
+
+###  💻 Escopo
  
-Para dar contexto ao desafio, imaginei o **Aura Plus** como o hub oficial de uma empresa de tecnologia fictícia: o lugar onde o colaborador abre e acompanha pedidos, acessa ferramentas essenciais, fala com o suporte técnico e se mantém atualizado com as novidades da plataforma.
+**Aplicação**
+- Aplicação criada do zero na instância ServiceNow, com configuração própria.
+ 
+**Interface (Service Portal)**
+- Tema visual personalizado (cores, tipografia, cabeçalho, rodapé e componentes).
+- Páginas e widgets customizados.
+
+##
 
 <img width="1875" height="1909" alt="Página inicial do Aura Portal" src="https://github.com/user-attachments/assets/064f7f33-2605-4de3-8ae1-3b5ce9023f26" />
 
@@ -16,8 +25,6 @@ Para dar contexto ao desafio, imaginei o **Aura Plus** como o hub oficial de uma
 > Página inicial do portal.
 
 ## ✨ Projeto
-
-O portal foi pensado para que qualquer colaborador consiga, em poucos cliques, **pedir o que precisa** ou **resolver um problema**, sem depender de e-mails ou conversas paralelas.
 
 ### 🔹 Divisão das páginas e seções
 
@@ -43,8 +50,7 @@ O portal foi pensado para que qualquer colaborador consiga, em poucos cliques, *
 
 ### 🔹 Página 404
 
-<img width="1870" height="918" alt="Animação da página 404" src="https://github.com/user-attachments/assets/c2b9050b-b017-478f-af7b-20f02586c0ac.gif" />
-
+<img width="1200" alt="Animacao da pagina 404" src="https://github.com/user-attachments/assets/c2b9050b-b017-478f-af7b-20f02586c0ac" />
 
 ## 🎨 Identidade visual
 
